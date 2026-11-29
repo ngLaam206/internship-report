@@ -29,6 +29,7 @@ To look back honestly at my 10-week progress, here is my self-assessment:
 
 ### What I Still Need to Improve
 
+* Manage weekly schedules more strictly to finish tasks on time and build a more consistent habit of checking and cleaning up AWS lab resources right after testing.
 * Gain more real-world experience debugging larger multi-service architectures and IaC templates (CloudFormation/Terraform).
 * Improve English speaking and technical presentation confidence when explaining my cloud designs.
 * Keep practicing scenario questions to earn the **AWS Certified Solutions Architect – Associate (SAA-C03)** certification.

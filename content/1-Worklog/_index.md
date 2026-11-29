@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**On this page**, I document my complete **10-week** AWS learning and project journey during the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** internship at Amazon Web Services Vietnam (from **26/09/2026** to **26/12/2026**). Structured into **3 progressive phases**, each week combines cloud architecture theory with hands-on AWS Console/CLI labs, technical blogging, and strict AWS cost management:
+**On this page**, I document my complete **10-week** AWS learning and project journey during the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** internship at Amazon Web Services Vietnam (internship period from **26/09/2026** to **26/12/2026**; Weeks 1–10 from **28/09/2026 – 04/12/2026** focus on hands-on AWS labs and project delivery, while **05/12 – 26/12/2026** is reserved for report finalization, SAA-C03 review, and final defense). Structured into **3 progressive phases**, each week combines cloud architecture theory with hands-on AWS Console/CLI labs, technical blogging, and strict AWS cost management:
 
 ### Phase 1: Networking, Security & Virtual Compute (Weeks 1 – 3)
 

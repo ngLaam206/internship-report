@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Trong trang nhật ký này** ghi lại toàn bộ tiến trình học tập và triển khai dự án trong **10 tuần** thực tập tại Amazon Web Services Việt Nam thuộc chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** (từ ngày **26/09/2026** đến ngày **26/12/2026**). Lộ trình được chia thành **3 giai đoạn**, kết hợp chặt chẽ giữa lý thuyết kiến trúc AWS, thực hành lab trên Console/CLI, viết blog kỹ thuật và kiểm soát chi phí AWS:
+**Trong trang nhật ký này** ghi lại toàn bộ tiến trình học tập và triển khai dự án trong **10 tuần** thực tập tại Amazon Web Services Việt Nam thuộc chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** (tổng thời gian thực tập **26/09/2026 – 26/12/2026**; trong đó 10 tuần từ **28/09/2026 – 04/12/2026** tập trung học AWS, làm lab và dựng dự án, còn **05/12 – 26/12/2026** dành cho hoàn thiện báo cáo, ôn thi SAA-C03 và bảo vệ cuối kỳ). Lộ trình được chia thành **3 giai đoạn**, kết hợp chặt chẽ giữa lý thuyết kiến trúc AWS, thực hành lab trên Console/CLI, viết blog kỹ thuật và kiểm soát chi phí AWS:
 
 ### Giai đoạn 1: Hạ tầng mạng, Bảo mật & Máy chủ ảo (Tuần 1 – Tuần 3)
 

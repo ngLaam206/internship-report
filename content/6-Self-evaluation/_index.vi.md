@@ -29,6 +29,7 @@ Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt 
 
 ### Những điểm cần cố gắng thêm
 
+* Quản lý thời gian và tiến độ từng tuần chặt chẽ hơn, đồng thời rèn thói quen kiểm tra và dọn dẹp tài nguyên AWS đều đặn ngay sau mỗi buổi thực hành.
 * Thực hành nhiều hơn để xử lý nhanh các lỗi phức tạp khi kết hợp nhiều dịch vụ và viết IaC (CloudFormation/Terraform) mượt hơn.
 * Cải thiện khả năng thuyết trình và giao tiếp tiếng Anh chuyên ngành khi trình bày kiến trúc hệ thống.
 * Tiếp tục ôn luyện thêm các bài tập tình huống để thi chứng chỉ **AWS Certified Solutions Architect – Associate (SAA-C03)**.

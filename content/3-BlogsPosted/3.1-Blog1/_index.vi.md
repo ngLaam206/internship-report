@@ -18,7 +18,7 @@ Cách đi vòng này có 2 điểm bất tiện rõ rệt:
 ---
 
 ## 2. VPC Gateway Endpoint giải quyết thế nào (với giá $0)?
-Làm theo bài hướng dẫn tại [Workshop Truy cập S3 từ VPC](../../vi/5-workshop/5.3-s3-vpc/), khi tạo **VPC Gateway Endpoint** (`com.amazonaws.<region>.s3`), bạn mở ra một đường đi tắt riêng tư thẳng tới S3:
+Làm theo bài hướng dẫn tại [Workshop Truy cập S3 từ VPC](../../5-workshop/5.3-s3-vpc/), khi tạo **VPC Gateway Endpoint** (`com.amazonaws.<region>.s3`), bạn mở ra một đường đi tắt riêng tư thẳng tới S3:
 - **Miễn phí 100%:** AWS không thu phí giờ hay phí theo GB cho Gateway Endpoint của S3 và DynamoDB.
 - **Không cần Internet / NAT Gateway:** Dữ liệu đi thẳng từ Private Route Table tới S3 trên mạng nội bộ của AWS.
 - **Tự động thêm Route:** Chỉ cần chọn Private Route Table, AWS tự thêm dòng định tuyến Prefix List (`pl-xxxxxx -> vpce-xxxxxx`).
@@ -66,4 +66,4 @@ Nếu muốn chắc chắn S3 bucket chỉ nhận yêu cầu đi qua đúng VPC 
 ---
 
 ## 4. Kết luận
-Với người mới học AWS, gắn **S3 Gateway Endpoint** vào Private Route Table là một thói quen cực kỳ đáng làm: thao tác chỉ mất 2 phút, hoàn toàn miễn phí, bảo mật hơn và tránh tốn tiền băng thông NAT Gateway. (Ngoài ra, nếu cần truy cập S3 từ mạng On-premises qua VPN, bạn có thể xem tiếp phần **Interface Endpoint** ở [mục 5.4 của Workshop](../../vi/5-workshop/5.4-s3-onprem/)!)
+Với người mới học AWS, gắn **S3 Gateway Endpoint** vào Private Route Table là một thói quen cực kỳ đáng làm: thao tác chỉ mất 2 phút, hoàn toàn miễn phí, bảo mật hơn và tránh tốn tiền băng thông NAT Gateway. (Ngoài ra, nếu cần truy cập S3 từ mạng On-premises qua VPN, bạn có thể xem tiếp phần **Interface Endpoint** ở [mục 5.4 của Workshop](../../5-workshop/5.4-s3-onprem/)!)
