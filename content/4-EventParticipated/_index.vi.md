@@ -6,6 +6,24 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong suốt kỳ thực tập **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** (**26/09/2026 – 26/12/2026**), mục này dùng để ghi lại các buổi workshop kỹ thuật, sự kiện cộng đồng AWS và buổi chia sẻ chuyên môn mà mình tham gia.
+Trong suốt kỳ thực tập tại **First Cloud AI Journey (FCAJ)**, mình đã có cơ hội tham gia **3 sự kiện chuyên ngành**. Mỗi sự kiện đều là một trải nghiệm đáng nhớ, mang lại những góc nhìn mới mẻ và giá trị về Điện toán đám mây (Cloud Computing) và Trí tuệ nhân tạo (AI), cùng những phần quà ý nghĩa, những người bạn mới và các mentor truyền cảm hứng.
 
-> **Trạng thái:** Đang cập nhật danh sách sự kiện thực tế, bài học thu hoạch và hình ảnh tham gia trong kỳ thực tập. Mỗi sự kiện sẽ ghi rõ tên sự kiện, thời gian, địa điểm, vai trò tham gia và những kiến thức áp dụng được vào dự án.
+## Danh sách các sự kiện đã tham gia
+
+### [Event 1: Talkshow on AI Agent](4.1-event1/)
+
+* **Thời gian:** 26/09/2026
+* **Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, số 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
+* **Vai trò:** Người tham dự
+
+### [Event 2: AWS FOR SOFTWARE & FINANCIAL SERVICES COMPANIES DAY](4.2-event2/)
+
+* **Thời gian:** 08/10/2026
+* **Địa điểm:** 88 Đồng Khởi, Sài Gòn, TP. Hồ Chí Minh
+* **Vai trò:** Người tham dự
+
+### Event 3: (Tên sự kiện sẽ được cập nhật)
+
+* **Thời gian:** Đang cập nhật
+* **Địa điểm:** Đang cập nhật
+* **Vai trò:** Người tham dự
