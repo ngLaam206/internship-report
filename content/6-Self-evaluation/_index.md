@@ -14,10 +14,10 @@ To look back honestly at my 10-week progress, here is my self-assessment:
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | --- | --- | ---- | ---- | ------- |
-| 1 | **Professional knowledge & skills** | Understanding core AWS services and completing hands-on labs | ✅ | ☐ | ☐ |
-| 2 | **Ability to learn** | Picking up new cloud concepts steadily and troubleshooting via AWS docs | ✅ | ☐ | ☐ |
-| 3 | **Proactiveness** | Practicing extra scenarios, writing blogs, and testing configurations myself | ✅ | ☐ | ☐ |
-| 4 | **Sense of responsibility** | Finishing weekly tasks on time and cleaning up lab resources carefully | ✅ | ☐ | ☐ |
+| 1 | **Professional knowledge & skills** | Understanding core AWS services and completing hands-on labs | ☐ | ✅ | ☐ |
+| 2 | **Ability to learn** | Picking up new cloud concepts steadily and troubleshooting via AWS docs | ☐ | ✅ | ☐ |
+| 3 | **Proactiveness** | Practicing extra scenarios, writing blogs, and testing configurations myself | ☐ | ✅ | ☐ |
+| 4 | **Sense of responsibility** | Finishing weekly tasks on time and cleaning up lab resources carefully | ☐ | ☐ | ✅ |
 | 5 | **Discipline** | Following internship guidelines, MFA security habits, and weekly schedules | ✅ | ☐ | ☐ |
 | 6 | **Progressive mindset** | Listening openly to mentor feedback and fixing gaps in my designs | ✅ | ☐ | ☐ |
 | 7 | **Communication** | Writing clear bilingual worklogs, diagrams, and technical blogs | ☐ | ✅ | ☐ |
@@ -25,7 +25,7 @@ To look back honestly at my 10-week progress, here is my self-assessment:
 | 9 | **Professional conduct** | Respecting mentors, coordinators, and teammates | ✅ | ☐ | ☐ |
 | 10 | **Problem-solving skills** | Fixing common beginner errors (IAM permissions, NACL ports, timeouts) | ☐ | ✅ | ☐ |
 | 11 | **Contribution to project/team** | Delivering Proposal, 3 technical blogs, and reproducible Workshop docs | ✅ | ☐ | ☐ |
-| 12 | **Overall** | Overall assessment of the 10-week internship | ✅ | ☐ | ☐ |
+| 12 | **Overall** | Overall assessment of the 10-week internship | ☐ | ✅ | ☐ |
 
 ### What I Still Need to Improve
 

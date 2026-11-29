@@ -14,10 +14,10 @@ Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt 
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 | --- | --- | --- | --- | --- | ---------- |
-| 1 | **Kiến thức và kỹ năng chuyên môn** | Hiểu các dịch vụ AWS cốt lõi và hoàn thành tốt các bài lab thực hành | ✅ | ☐ | ☐ |
-| 2 | **Khả năng học hỏi** | Tiếp thu dịch vụ mới khá nhanh và biết tự tra cứu tài liệu AWS khi gặp lỗi | ✅ | ☐ | ☐ |
-| 3 | **Chủ động** | Tự tìm hiểu thêm, viết blog chia sẻ và thử nghiệm lại cấu hình sau giờ học | ✅ | ☐ | ☐ |
-| 4 | **Tinh thần trách nhiệm** | Hoàn thành đúng tiến độ từng tuần và có ý thức xóa tài nguyên tránh tốn phí | ✅ | ☐ | ☐ |
+| 1 | **Kiến thức và kỹ năng chuyên môn** | Hiểu các dịch vụ AWS cốt lõi và hoàn thành tốt các bài lab thực hành | ☐ | ✅ | ☐ |
+| 2 | **Khả năng học hỏi** | Tiếp thu dịch vụ mới khá nhanh và biết tự tra cứu tài liệu AWS khi gặp lỗi | ☐ | ✅ | ☐ |
+| 3 | **Chủ động** | Tự tìm hiểu thêm, viết blog chia sẻ và thử nghiệm lại cấu hình sau giờ học | ☐ | ✅ | ☐ |
+| 4 | **Tinh thần trách nhiệm** | Hoàn thành đúng tiến độ từng tuần và có ý thức xóa tài nguyên tránh tốn phí | ☐ | ☐ | ✅ |
 | 5 | **Kỷ luật** | Tuân thủ đúng nội quy, thói quen bảo mật (bật MFA, không hardcode mật khẩu) | ✅ | ☐ | ☐ |
 | 6 | **Tính cầu tiến** | Tiếp thu góp ý của mentor và chỉnh sửa lại thiết kế, tài liệu kịp thời | ✅ | ☐ | ☐ |
 | 7 | **Giao tiếp** | Trình bày worklog song ngữ, sơ đồ và bài viết tương đối rõ ràng | ☐ | ✅ | ☐ |
@@ -25,7 +25,7 @@ Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt 
 | 9 | **Ứng xử chuyên nghiệp** | Tôn trọng mentor, anh chị hỗ trợ và môi trường làm việc tại AWS | ✅ | ☐ | ☐ |
 | 10 | **Tư duy giải quyết vấn đề** | Tự tìm và sửa được các lỗi cơ bản (thiếu quyền IAM, lỗi NACL, sai Security Group) | ☐ | ✅ | ☐ |
 | 11 | **Đóng góp vào dự án/tổ chức** | Hoàn thiện đủ Proposal, 3 bài blog và tài liệu Workshop cho người mới | ✅ | ☐ | ☐ |
-| 12 | **Tổng thể** | Đánh giá chung toàn bộ kỳ thực tập 10 tuần | ✅ | ☐ | ☐ |
+| 12 | **Tổng thể** | Đánh giá chung toàn bộ kỳ thực tập 10 tuần | ☐ | ✅ | ☐ |
 
 ### Những điểm cần cố gắng thêm
 
