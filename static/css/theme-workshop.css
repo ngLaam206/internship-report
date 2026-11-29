@@ -226,3 +226,13 @@ div.notices.info p {
   border-top: 30px solid #fd9827;
   background: #fff2db;
 }
+
+#select-language {
+  color: #ccc !important;
+  font-size: 15px;
+}
+
+#select-language option {
+  color: #323235 !important;
+  background-color: #ffffff !important;
+}
